@@ -1345,3 +1345,4 @@
 | [2026-12-24-T11-04-54](2026-12-24-T11-04-54) | Nightly benchmark | main | schedule | [7368358](https://github.com/shadow/shadow/commit/7368358090ead4499b2adb9de2c1345a297e0d34) |
 | [2026-12-25-T11-15-17](2026-12-25-T11-15-17) | Nightly benchmark | main | schedule | [94ba112](https://github.com/shadow/shadow/commit/94ba11279c91c86fadd7bdbb05265bad3d00f5a2) |
 | [2026-12-26-T10-52-52](2026-12-26-T10-52-52) | Weekly benchmark | main | schedule | [94ba112](https://github.com/shadow/shadow/commit/94ba11279c91c86fadd7bdbb05265bad3d00f5a2) |
+| [2026-12-29-T15-34-58](2026-12-29-T15-34-58) | Nightly benchmark | main | schedule | [70d5bbc](https://github.com/shadow/shadow/commit/70d5bbcfd3dafa66bd09e64e41f2df13a0f13c42) |
